@@ -16,6 +16,7 @@
   --space-section: 6rem;
   --space-section-sm: 4rem;
   --max-width: 1140px;
+  --page-gutter: 1.5rem;
   /* Design system: rounded scale */
   --radius-sm: 8px;
   --radius-md: 12px;
@@ -74,13 +75,20 @@ h1, h2, h3, h4 {
 }
 
 section {
-  padding: var(--space-section-sm) 1.5rem;
+  padding: var(--space-section-sm) 0;
+  margin: 0 var(--page-gutter);
+}
+
+section > * {
   max-width: var(--max-width);
-  margin: 0 auto;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--page-gutter);
+  padding-right: var(--page-gutter);
 }
 
 @media (min-width: 768px) {
   section {
-    padding: var(--space-section) 2rem;
+    padding: var(--space-section) 0;
   }
 }

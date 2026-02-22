@@ -8,14 +8,14 @@
   border-bottom: 1px solid var(--color-gray-200);
   font-weight: 500;
   border-radius: 0 0 var(--radius-2xl) var(--radius-2xl);
-  margin: 0 0.75rem;
+  margin: 0 var(--page-gutter);
   box-shadow: var(--shadow-sm);
 }
 
 .wrap {
   max-width: var(--max-width);
   margin: 0 auto;
-  padding: 1rem 1.5rem;
+  padding: 1rem 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -50,8 +50,8 @@
   flex-direction: column;
   position: absolute;
   top: 100%;
-  left: 0.75rem;
-  right: 0.75rem;
+  left: 0;
+  right: 0;
   margin-top: 0.25rem;
   background: var(--color-white);
   padding: 1rem;

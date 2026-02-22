@@ -1,6 +1,8 @@
 .page {
-  padding: 4rem 1.5rem 5rem;
+  padding: 4rem var(--page-gutter) 5rem;
   min-height: 60vh;
+  max-width: var(--max-width);
+  margin: 0 auto;
 }
 
 .back {
