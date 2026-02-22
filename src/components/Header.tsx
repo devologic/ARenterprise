@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { Menu, X, Globe } from 'lucide-react'
 import { useLang } from '../context/LangContext'
 import styles from './Header.module.css'
@@ -7,15 +7,29 @@ import styles from './Header.module.css'
 export function Header() {
   const { t, lang, setLang } = useLang()
   const [open, setOpen] = useState(false)
+  const location = useLocation()
+  const navigate = useNavigate()
 
   const navLinks = [
-    { to: '/', label: t.nav.home },
-    { to: '/#about', label: t.nav.about },
-    { to: '/#services', label: t.nav.services },
-    { to: '/#markets', label: t.nav.markets },
-    { to: '/#gallery', label: t.nav.gallery },
-    { to: '/#contact', label: t.nav.contact },
+    { to: '/', hash: '', label: t.nav.home },
+    { to: '/', hash: '#about', label: t.nav.about },
+    { to: '/', hash: '#services', label: t.nav.services },
+    { to: '/', hash: '#markets', label: t.nav.markets },
+    { to: '/', hash: '#gallery', label: t.nav.gallery },
+    { to: '/', hash: '#contact', label: t.nav.contact },
   ]
+
+  const handleNavClick = (hash: string) => (e: React.MouseEvent) => {
+    setOpen(false)
+    if (location.pathname === '/' && hash) {
+      const el = document.getElementById(hash.slice(1))
+      if (el) {
+        e.preventDefault()
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+        navigate('/' + hash, { replace: true })
+      }
+    }
+  }
 
   return (
     <header className={styles.header}>
@@ -25,12 +39,12 @@ export function Header() {
         </Link>
 
         <nav className={`${styles.nav} ${open ? styles.navOpen : ''}`}>
-          {navLinks.map(({ to, label }) => (
+          {navLinks.map(({ to, hash, label }) => (
             <Link
-              key={to}
-              to={to}
+              key={to + hash}
+              to={to + hash}
               className={styles.navLink}
-              onClick={() => setOpen(false)}
+              onClick={handleNavClick(hash)}
             >
               {label}
             </Link>
