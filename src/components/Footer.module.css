@@ -1,0 +1,38 @@
+.footer {
+  background: var(--color-navy);
+  color: var(--color-white);
+  padding: 2.5rem 1.5rem;
+}
+
+.wrap {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.links {
+  margin-bottom: 1rem;
+}
+
+.links a {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+}
+
+.links a:hover {
+  color: var(--color-white);
+}
+
+.sep {
+  margin: 0 0.5rem;
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 0.75rem;
+}
+
+.rights {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.5);
+  letter-spacing: 0.02em;
+}

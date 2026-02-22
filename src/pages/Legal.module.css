@@ -1,0 +1,58 @@
+.page {
+  padding: 4rem 1.5rem 5rem;
+  min-height: 60vh;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-blue);
+  margin-bottom: 1.5rem;
+}
+
+.back:hover {
+  color: var(--color-accent);
+}
+
+.article {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.h1 {
+  font-size: 1.75rem;
+  color: var(--color-black);
+  margin-bottom: 0.5rem;
+}
+
+.meta {
+  font-size: 0.9rem;
+  color: var(--color-gray-600);
+  margin-bottom: 1.5rem;
+}
+
+.intro {
+  font-size: 1rem;
+  color: var(--color-gray-600);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.section {
+  margin-bottom: 2rem;
+}
+
+.h2 {
+  font-size: 1.15rem;
+  color: var(--color-blue);
+  margin-bottom: 0.5rem;
+}
+
+.p {
+  font-size: 0.98rem;
+  color: var(--color-black);
+  line-height: 1.6;
+}

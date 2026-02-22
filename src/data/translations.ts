@@ -1,0 +1,158 @@
+export const translations = {
+  es: {
+    nav: {
+      home: 'Inicio',
+      about: 'Nosotros',
+      services: 'Servicios',
+      markets: 'Mercados',
+      gallery: 'Galería',
+      contact: 'Contacto',
+      terms: 'Términos y condiciones',
+      privacy: 'Política de privacidad',
+    },
+    hero: {
+      title: 'AR ENTERPRISES',
+      subtitle: 'Consultoría de marketing, estrategia y expansión a nivel global',
+      cta: 'Contactar',
+    },
+    about: {
+      title: 'Sobre nosotros',
+      text: 'AR ENTERPRISES LLC es una consultora especializada en marketing, estrategia y expansión internacional. Con más de 8 años de experiencia en el mercado global, acompañamos a empresas y marcas en su crecimiento y consolidación en nuevos territorios.',
+    },
+    services: {
+      title: 'Servicios',
+      marketing: 'Marketing estratégico',
+      marketingDesc: 'Desarrollo e implementación de estrategias de marketing adaptadas a cada mercado y objetivo.',
+      strategy: 'Estrategia de negocio',
+      strategyDesc: 'Planificación y ejecución de planes de expansión y posicionamiento internacional.',
+      expansion: 'Expansión global',
+      expansionDesc: 'Asesoramiento integral para la entrada y el desarrollo en mercados internacionales.',
+    },
+    markets: {
+      title: 'Mercados',
+      asia: 'Asia',
+      asiaDesc: 'Presencia y conocimiento en los principales mercados asiáticos. Estrategias adaptadas a la diversidad cultural y regulatoria de la región.',
+      latam: 'Latinoamérica',
+      latamDesc: 'Experiencia en la expansión hacia mercados latinoamericanos, con foco en regulaciones locales y tendencias de consumo.',
+      europe: 'Europa',
+      europeDesc: 'Asesoramiento para operar en la Unión Europea y otros mercados europeos, con atención al marco normativo y competitivo.',
+    },
+    gallery: {
+      title: 'Galería',
+    },
+    contact: {
+      title: 'Contacto',
+      email: 'Correo electrónico',
+      company: 'Empresa',
+      id: 'Identificación fiscal',
+      address: 'Dirección',
+    },
+    footer: {
+      rights: 'Todos los derechos reservados.',
+    },
+    terms: {
+      title: 'Términos y condiciones',
+      lastUpdate: 'Última actualización',
+      intro: 'Al acceder y utilizar el sitio web de AR ENTERPRISES LLC («nosotros», «nuestro»), usted acepta estos términos y condiciones.',
+      sections: [
+        { title: 'Uso del sitio', content: 'El contenido de este sitio es únicamente informativo. No constituye asesoramiento legal, fiscal ni profesional. El uso del sitio debe ser lícito y no perjudicial para terceros.' },
+        { title: 'Propiedad intelectual', content: 'Todos los contenidos, marcas y materiales del sitio son propiedad de AR ENTERPRISES LLC o de sus licenciantes y están protegidos por las leyes aplicables.' },
+        { title: 'Limitación de responsabilidad', content: 'AR ENTERPRISES LLC no se hace responsable de daños derivados del uso o la imposibilidad de uso de este sitio o de la información en él contenida.' },
+        { title: 'Modificaciones', content: 'Nos reservamos el derecho de modificar estos términos en cualquier momento. El uso continuado del sitio tras los cambios implica la aceptación de los nuevos términos.' },
+        { title: 'Ley aplicable', content: 'Estos términos se rigen por la legislación aplicable en Georgia. Cualquier controversia será sometida a los tribunales competentes.' },
+      ],
+    },
+    privacy: {
+      title: 'Política de privacidad',
+      lastUpdate: 'Última actualización',
+      intro: 'AR ENTERPRISES LLC («nosotros») se compromete a proteger la privacidad de los visitantes de este sitio web.',
+      sections: [
+        { title: 'Datos que recogemos', content: 'Podemos recoger datos que usted nos facilite voluntariamente (por ejemplo, a través del formulario de contacto o correo electrónico), como nombre, correo electrónico y mensaje.' },
+        { title: 'Uso de los datos', content: 'Utilizamos sus datos únicamente para responder a sus consultas, mejorar nuestros servicios y, si usted lo acepta, enviar información relevante sobre nuestros servicios.' },
+        { title: 'No cesión a terceros', content: 'No vendemos ni cedemos sus datos personales a terceros para fines comerciales. Solo podremos compartir datos cuando sea necesario por obligación legal.' },
+        { title: 'Seguridad', content: 'Aplicamos medidas técnicas y organizativas para proteger sus datos frente a accesos no autorizados, pérdida o alteración.' },
+        { title: 'Derechos', content: 'Usted puede solicitar acceso, rectificación o supresión de sus datos personales contactando a info@arenterprises.world.' },
+        { title: 'Cookies', content: 'Este sitio puede utilizar cookies técnicas necesarias para el funcionamiento del sitio. No utilizamos cookies de publicidad o seguimiento sin su consentimiento.' },
+      ],
+    },
+  },
+  en: {
+    nav: {
+      home: 'Home',
+      about: 'About us',
+      services: 'Services',
+      markets: 'Markets',
+      gallery: 'Gallery',
+      contact: 'Contact',
+      terms: 'Terms and conditions',
+      privacy: 'Privacy policy',
+    },
+    hero: {
+      title: 'AR ENTERPRISES',
+      subtitle: 'Marketing, strategy and global expansion consultancy',
+      cta: 'Contact us',
+    },
+    about: {
+      title: 'About us',
+      text: 'AR ENTERPRISES LLC is a consultancy specialised in marketing, strategy and international expansion. With over 8 years of experience in the global market, we support companies and brands in their growth and consolidation in new territories.',
+    },
+    services: {
+      title: 'Services',
+      marketing: 'Strategic marketing',
+      marketingDesc: 'Development and implementation of marketing strategies tailored to each market and objective.',
+      strategy: 'Business strategy',
+      strategyDesc: 'Planning and execution of expansion and international positioning plans.',
+      expansion: 'Global expansion',
+      expansionDesc: 'Comprehensive advice for market entry and development in international markets.',
+    },
+    markets: {
+      title: 'Markets',
+      asia: 'Asia',
+      asiaDesc: 'Presence and expertise in key Asian markets. Strategies adapted to the region\'s cultural and regulatory diversity.',
+      latam: 'Latin America',
+      latamDesc: 'Experience in expanding into Latin American markets, with a focus on local regulations and consumption trends.',
+      europe: 'Europe',
+      europeDesc: 'Advice for operating in the European Union and other European markets, with attention to the regulatory and competitive framework.',
+    },
+    gallery: {
+      title: 'Gallery',
+    },
+    contact: {
+      title: 'Contact',
+      email: 'Email',
+      company: 'Company',
+      id: 'Tax ID',
+      address: 'Address',
+    },
+    footer: {
+      rights: 'All rights reserved.',
+    },
+    terms: {
+      title: 'Terms and conditions',
+      lastUpdate: 'Last update',
+      intro: 'By accessing and using the website of AR ENTERPRISES LLC («we», «our»), you agree to these terms and conditions.',
+      sections: [
+        { title: 'Use of the site', content: 'The content of this site is for information only. It does not constitute legal, tax or professional advice. Use of the site must be lawful and not harmful to third parties.' },
+        { title: 'Intellectual property', content: 'All content, trademarks and materials on the site are the property of AR ENTERPRISES LLC or its licensors and are protected by applicable laws.' },
+        { title: 'Limitation of liability', content: 'AR ENTERPRISES LLC is not liable for damages arising from the use or inability to use this site or the information contained therein.' },
+        { title: 'Modifications', content: 'We reserve the right to modify these terms at any time. Continued use of the site after changes implies acceptance of the new terms.' },
+        { title: 'Applicable law', content: 'These terms are governed by the applicable law in Georgia. Any dispute shall be submitted to the competent courts.' },
+      ],
+    },
+    privacy: {
+      title: 'Privacy policy',
+      lastUpdate: 'Last update',
+      intro: 'AR ENTERPRISES LLC («we») is committed to protecting the privacy of visitors to this website.',
+      sections: [
+        { title: 'Data we collect', content: 'We may collect data that you voluntarily provide to us (e.g. via the contact form or email), such as name, email and message.' },
+        { title: 'Use of data', content: 'We use your data only to respond to your enquiries, improve our services and, if you consent, to send you relevant information about our services.' },
+        { title: 'No transfer to third parties', content: 'We do not sell or transfer your personal data to third parties for commercial purposes. We will only share data when required by law.' },
+        { title: 'Security', content: 'We apply technical and organisational measures to protect your data against unauthorised access, loss or alteration.' },
+        { title: 'Rights', content: 'You may request access, rectification or deletion of your personal data by contacting info@arenterprises.world.' },
+        { title: 'Cookies', content: 'This site may use technical cookies necessary for the operation of the site. We do not use advertising or tracking cookies without your consent.' },
+      ],
+    },
+  },
+} as const
+
+export type Lang = keyof typeof translations
