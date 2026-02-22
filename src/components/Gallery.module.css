@@ -1,5 +1,7 @@
 .gallery {
   background: var(--color-white);
+  padding-top: 3rem;
+  padding-bottom: 3rem;
 }
 
 .title {
@@ -26,36 +28,37 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 2.75rem;
-  height: 2.75rem;
-  background: transparent;
+  width: 3rem;
+  height: 3rem;
+  background: var(--color-gray-100);
   color: var(--color-gray-600);
-  border: 1px solid var(--color-gray-200);
-  border-radius: var(--radius);
+  border: none;
+  border-radius: var(--radius-full);
   cursor: pointer;
-  transition: border-color var(--transition), color var(--transition), background var(--transition);
+  transition: background var(--transition), color var(--transition), transform var(--transition);
 }
 
 .arrow:hover {
-  border-color: var(--color-gray-500);
+  background: var(--color-gray-200);
   color: var(--color-black);
-  background: var(--color-gray-100);
+  transform: scale(1.05);
 }
 
 .slideWrap {
   flex: 1;
   position: relative;
-  border-radius: var(--radius);
+  border-radius: var(--radius-2xl);
   overflow: hidden;
   aspect-ratio: 16/9;
   background: var(--color-gray-100);
+  box-shadow: var(--shadow-md);
 }
 
 .slide {
   position: absolute;
   inset: 0;
   opacity: 0;
-  transition: opacity 0.4s ease;
+  transition: opacity 0.45s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .slideActive {
@@ -78,13 +81,13 @@
 
 .dot,
 .dotActive {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-full);
   border: none;
   cursor: pointer;
   padding: 0;
-  transition: background var(--transition);
+  transition: background var(--transition), transform var(--transition);
 }
 
 .dot {
@@ -93,8 +96,10 @@
 
 .dot:hover {
   background: var(--color-gray-400);
+  transform: scale(1.15);
 }
 
 .dotActive {
   background: var(--color-navy);
+  transform: scale(1.2);
 }

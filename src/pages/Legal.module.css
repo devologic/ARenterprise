@@ -11,15 +11,23 @@
   font-weight: 500;
   color: var(--color-blue);
   margin-bottom: 1.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-full);
+  transition: background var(--transition), color var(--transition);
 }
 
 .back:hover {
   color: var(--color-accent);
+  background: var(--color-gray-100);
 }
 
 .article {
   max-width: 720px;
   margin: 0 auto;
+  padding: 2.5rem;
+  background: var(--color-offwhite);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-sm);
 }
 
 .h1 {

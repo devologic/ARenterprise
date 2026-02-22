@@ -54,6 +54,15 @@ export function Header() {
             >
               EN
             </button>
+            <span className={styles.langSep}>|</span>
+            <button
+              type="button"
+              className={lang === 'ka' ? styles.langActive : ''}
+              onClick={() => setLang('ka')}
+              aria-label="ქართული"
+            >
+              KA
+            </button>
           </div>
         </nav>
 

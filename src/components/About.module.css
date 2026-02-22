@@ -1,21 +1,28 @@
 .about {
   background: var(--color-offwhite);
+  padding-top: 3rem;
+  padding-bottom: 3rem;
 }
 
 .inner {
   max-width: 580px;
   margin: 0 auto;
   text-align: center;
+  padding: 2.5rem 2rem;
+  background: var(--color-white);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-md);
 }
 
 .iconWrap {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 1px;
+  width: 4px;
   height: 2.5rem;
-  background: var(--color-blue);
+  background: linear-gradient(180deg, var(--color-blue) 0%, var(--color-accent) 100%);
   margin-bottom: 1.75rem;
+  border-radius: var(--radius-full);
 }
 
 .title {
